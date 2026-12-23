@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Send lock",
+    "description": "Makes Enter add a newline; send with Cmd+Enter on macOS or Ctrl+Enter elsewhere.",
+    "detail": "docs/DETAIL.md"
+  }
+}

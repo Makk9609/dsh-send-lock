@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "发送锁",
+    "description": "让回车只换行；需要发送时，在 macOS 按 Cmd+Enter，在其他平台按 Ctrl+Enter。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
